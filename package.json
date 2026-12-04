@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@marp-team/marp-cli": "4.5.1",
-    "astro": "7.4.13",
+    "astro": "7.4.14",
     "cpx2": "9.1.0",
     "npm-run-all2": "9.1.0"
   },
