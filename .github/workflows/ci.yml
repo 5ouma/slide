@@ -29,8 +29,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  astro-check:
-    name: 🚀 Astro Check
+  type-check:
+    name: 🔍 Type Check
     permissions:
       contents: read
     runs-on: ubuntu-slim
@@ -45,11 +45,11 @@ jobs:
       - name: 🍞 Set up Bun with cache
         uses: 5ouma/utils/setup-bun-with-cache@v0.14.0
 
-      - name: 🚀 Astro check
-        run: bun run check:astro
+      - name: 🔍 Type check
+        run: bun run check
 
-  biome-check:
-    name: 🏞️ Biome Check
+  lint-check:
+    name: 🧹 Lint Check
     permissions:
       contents: read
     runs-on: ubuntu-slim
@@ -64,11 +64,11 @@ jobs:
       - name: 🍞 Set up Bun with Cache
         uses: 5ouma/utils/setup-bun-with-cache@v0.14.0
 
-      - name: 🏞️ Biome check
-        run: bun run check:biome
+      - name: 🧹 Lint check
+        run: bun run lint
 
-  textlint:
-    name: ✏️ textlint
+  lint-text-check:
+    name: ✏️ Lint Text Check
     permissions:
       contents: read
     runs-on: ubuntu-slim
@@ -83,8 +83,8 @@ jobs:
       - name: 🍞 Set up Bun with cache
         uses: 5ouma/utils/setup-bun-with-cache@v0.14.0
 
-      - name: ✏️ Run textlint
-        run: bun run check:textlint
+      - name: ✏️ Lint text check
+        run: bun run lint:text
 
   build-check:
     name: 🛠️ Build Check
